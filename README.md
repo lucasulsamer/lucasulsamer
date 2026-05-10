@@ -16,3 +16,5 @@
 | <img src="https://www.google.com/s2/favicons?domain=tw93.fun&sz=64" alt="Mole logo" width="18"> | Mole | Cleanup | [GitHub](https://github.com/tw93/Mole) | - |
 | <img src="https://www.google.com/s2/favicons?domain=iterm2.com&sz=64" alt="iTerm2 logo" width="18"> | iTerm2 | Terminal | [GitHub](https://github.com/gnachman/iTerm2) | - |
 | <img src="https://www.google.com/s2/favicons?domain=ohmyposh.dev&sz=64" alt="Oh My Posh logo" width="18"> | Oh My Posh | Terminal theming | [GitHub](https://github.com/JanDeDobbeleer/oh-my-posh) | - |
+
+Checkout [this](https://github.com/lucasulsamer/dotfiles) repo for my dotfiles
